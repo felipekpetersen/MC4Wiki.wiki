@@ -1,5 +1,5 @@
 [Descrever Gameplay]
 
-Experiência 
-Mecânicas
-Dificuldade
+* Experiência 
+* Mecânicas
+* Dificuldade
