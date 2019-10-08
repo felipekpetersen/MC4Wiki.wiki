@@ -1,0 +1,1 @@
+Como o jogador navega na superfície do jogo? Que clima é evocado nas telas de interface? Que música é usada? Inclua um diagrama de fluxo simples de como o player navegará na interface.
