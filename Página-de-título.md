@@ -1,0 +1,1 @@
+Incluir uma imagem, se possível, um titulo (de preferência um logotipo) e suas informações de contato, plataforma-alvo, público-alvo, classificação-alvo e data prevista para envio.
