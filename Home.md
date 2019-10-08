@@ -18,5 +18,5 @@ Welcome to the MC4Wiki wiki!
 
 [Página 9: Inimigos e Bosses](https://github.com/felipekpetersen/MC4Wiki/wiki/Página-9:-Inimigos-e-Bosses)
 
-[Página 10:Cenas de Corte, Materiais de Bônus e Concorrência](https://github.com/felipekpetersen/MC4Wiki/wiki/Página-10:-Cenas-de-Corte,-Materiais-de-Bônus-e-Concorrência)
+[Página 10: Cenas de Corte, Materiais de Bônus e Concorrência](https://github.com/felipekpetersen/MC4Wiki/wiki/Página-10:-Cenas-de-Corte,-Materiais-de-Bônus-e-Concorrência)
 
