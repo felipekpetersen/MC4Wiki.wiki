@@ -1,0 +1,1 @@
+Como o jogador cresce à medida que os desafios aumentam? Como isso se vincula à história? Descreva brevemente como esses sistemas funcionarão (pontos de experiência, dinheiro, pontuação, itens colecionáveis) e o que o jogador ganha à medida que cresce (novas habilidades, armas, movimentos adicionais, desbloqueáveis).
