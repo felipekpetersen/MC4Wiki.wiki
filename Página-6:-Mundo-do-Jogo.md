@@ -1,0 +1,1 @@
+Onde a gameplay acontece? Liste os ambientes que o jogador visitará com breves descrições. Como eles se vinculam à história? Que clima está sendo evocado em cada mundo? Como eles estão conectados? (Navegação linear ou no estilo de hub?) Inclua um diagrama de fluxo simples de como o player navegaria pelo mundo.
