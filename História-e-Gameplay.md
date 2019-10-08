@@ -1,0 +1,1 @@
+A página 2 deve incluir alguns parágrafos curtos sobre a história (começo, meio e fim ... ou pelo menos um momento de suspense) mencionando o ambiente, os personagens e o conflito. A descrição do gameplay deve fornecer uma breve idéia do fluxo do jogo - divida-o em etapas ou tópicos, se for mais fácil transmitir informações assim.
