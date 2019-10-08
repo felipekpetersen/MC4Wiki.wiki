@@ -1,0 +1,1 @@
+Quem o jogador controla? Qual é a história dele / dela? O que eles podem fazer que é único / especial para este jogo? O jogador pode fazer vários tipos de atividades? (Dirigir, fotografar etc.) O jogador muda de personagem? Qual é a diferença no jogo?
